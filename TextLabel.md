@@ -75,7 +75,7 @@ for i in range(10, 1)
     count.print i
     wait 1
 end for
-count.setPrefix ""
+count.setPrefix
 count.print "0!! Blast off!"
 ```
 

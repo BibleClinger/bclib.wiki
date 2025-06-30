@@ -7,7 +7,9 @@
 - Enum.count(self)
 - Enum.getName(self, id)
 
-## [Enum.Create(names, numericals=null)]
+# Detailed Documentation
+
+## Enum.Create(names, numericals=null)
 
 This function is called to create an Enum type.
 

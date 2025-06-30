@@ -68,8 +68,10 @@ Example code:
 
 ```miniscript
 import "bclib"
-count = bclib.TextLabel.Create({"column":30, "row":25, "prefix":"Countdown: "})
-for i in range(5, 1)
+
+count = bclib.TextLabel.Create({"column":25, "row":15, "prefix":"Countdown: "})
+clear
+for i in range(10, 1)
     count.print i
     wait 1
 end for

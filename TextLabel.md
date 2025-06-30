@@ -42,14 +42,14 @@ Example 1:
 ```
 import "bclib"
 
-scoreLabel = bclib.TextLabel.Create(5, 25)
+scoreLabel = bclib.TextLabel.Create(5, 25) // Column and row
 ```
 
 Example 2:
 
 ```import "bclib"
 
-healthLabel = bclib.TextLabel.Create({"column":50, "row":25, prefix:"Health: "})
+healthLabel = bclib.TextLabel.Create({"column":50, "row":25, prefix:"Health: "}) // Advanced object creation method.
 ```
 
 ## TextLabel.Make(column, row=null)

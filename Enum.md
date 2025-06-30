@@ -24,6 +24,8 @@ import "bclib"
 trafficEnum = bclib.Enum.Create("GREEN YELLOW RED")
 ```
 
+`trafficEnum` is now a map with three string entries (ie. "GREEN", "YELLOW", and "RED") with each one corresponding to a unique numerical id.
+
 ## Enum.Make(names, numericals=null)
 
 Alias for Enum.Create
@@ -35,6 +37,8 @@ Returns a list of names.
 Input:
 
 - `readOnly`: If true, returns the internal list of names. Modifying this list results in undefined behavior. By default, it is false, and a copy of the list is returned. This copy is safe for editing. This variable should only be set to true to save on performance by avoiding an explicit copy, but then care must be taken NOT to modify this list.
+
+Example code:
 
 ```miniscript
 import "bclib"
@@ -58,6 +62,8 @@ Input:
 
 - `readOnly`: If true, returns the internal list of ids. Modifying this list results in undefined behavior. By default, it is false, and a copy of the list is returned. This copy is safe for editing. This variable should only be set to true to safe on performance by avoiding an explicit copy, but then care must be taken NOT to modify this list.
 
+Example code:
+
 ```miniscript
 import "bclib"
 
@@ -79,6 +85,8 @@ Returns the number of names associated with this Enum. This is also the number o
 ## Enum.getName(self, id)
 
 Returns the name corresponding to this Enum's id.
+
+Example code:
 
 ```miniscript
 import "bclib"

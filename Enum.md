@@ -1,3 +1,11 @@
+# Purpose
+
+This supplies the need for Enum types in Mini Micro. Instead of using "magic numbers" or strings, you can easily set up a type with readable names that correspond to numerical ids. This type also comes with a slightly extra layer of type safety (as much as you can expect in a scripting language).
+
+See [this article](https://dev.to/bibleclinger/a-miniscript-enum-class-4pei) for a practical example of their use and a more detailed explanation.
+
+In short, if you find yourself using a number variable to represent one state out of a finite set of states, you may simply need an Enum type.
+
 # API Summary
 
 - Enum.Create(names, numericals=null)

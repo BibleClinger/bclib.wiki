@@ -23,7 +23,7 @@ This function is called to create an Enum type.
 
 Input:
 
-- `names`: It can be either a white-space-separated string, or else a list of strings.
+- `names`: It can be either a white-space-separated string, or else a list of strings. In order to avoid naming clashes, your name selection should NOT begin with an underscore, nor should it match the names of any of the functions that belong to the Enum class, such as `names`, `ids`, `count`, or `getName`.
 - `numericals`: Optional parameter. Do not use unless you want to supply your own specific numerical representation for each string. This is probably best used for specific circumstances where you're trying to create a corresponding Enum type to one on another system. `numericals` must be a list of numbers with a length equal to the amount of entries collected from `names`.
 
 To create an enum for a traffic light representing green, yellow, and red, the following code could be used:

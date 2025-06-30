@@ -27,15 +27,15 @@ If both `column` and `row` are NOT numbers, then the function attempts to read `
 
 The following map parameters are accepted:
 
-- display: the TextDisplay you wish the label to be applied to. Default value is `text`, which in a fresh Mini Micro boot without any modifications will point to the default TextDisplay.
-- column: the column to write the label. Default: 0
-- row: the row to write the label. Default: 0
-- eraseChar: if a character needs to be erased, this character will be used. If you supply a string, only the first character will be used. This is useful if you have a TextDisplay where a space is not the default background value, perhaps in some ASCII-style art games. This can also be useful for debugging to make sure your labels are properly printing and erasing. Default: " " (ie. a space)
-- terminatorChar: the character to write at the end of each print operation. If you supply a string, only the first character is used. **This is experimental.** If you find a practical use case for this, please let me know. Default: "" (ie. an empty string)
-- color: not implemented
-- bgcolor: not implemented
-- maxLen: The maximum length to print to the label, at which point the rest of the string will be truncated. Default: -1. Anything less than 1 carries a semantic meaning of no limit. This does not take the `prefix` into account.
-- prefix: A string prefixed to the label. This is not guarded by the `maxLen` entry. Default: "" (ie. an empty string)
+- `display`: the TextDisplay you wish the label to be applied to. Default value is `text`, which in a fresh Mini Micro boot without any modifications will point to the default TextDisplay.
+- `column`: the column to write the label. Default: 0
+- `row`: the row to write the label. Default: 0
+- `eraseChar`: if a character needs to be erased, this character will be used. If you supply a string, only the first character will be used. This is useful if you have a TextDisplay where a space is not the default background value, perhaps in some ASCII-style art games. This can also be useful for debugging to make sure your labels are properly printing and erasing. Default: " " (ie. a space)
+- `terminatorChar`: the character to write at the end of each print operation. If you supply a string, only the first character is used. **This is experimental.** If you find a practical use case for this, please let me know. Default: "" (ie. an empty string)
+- `color`: not implemented
+- `bgcolor`: not implemented
+- `maxLen`: The maximum length to print to the label, at which point the rest of the string will be truncated. Default: -1. Anything less than 1 carries a semantic meaning of no limit. This does not take the `prefix` into account.
+- `prefix`: A string prefixed to the label. This is not guarded by the `maxLen` entry. Default: "" (ie. an empty string)
 
 Example 1:
 

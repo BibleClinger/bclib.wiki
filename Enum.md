@@ -88,6 +88,10 @@ Returns the number of names associated with this Enum. This is also the number o
 
 Returns the name corresponding to this Enum's id.
 
+Input:
+
+- `id`: The id associated with this Enum to which you wish to retrieve its name.
+
 Example code:
 
 ```miniscript

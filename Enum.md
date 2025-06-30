@@ -1,7 +1,6 @@
 # API
 
-- [Enum.Create(names, numericals=null)](#Enum.Create(names,-numericals=null)
-- [text](url)
+- Enum.Create(names, numericals=null)
 - Enum.Make(names, numericals=null)
 - Enum.names(self, readOnly=false)
 - Enum.ids(self, readOnly=false)
@@ -29,7 +28,70 @@ trafficEnum = bclib.Enum.Create("GREEN YELLOW RED")
 
 Alias for Enum.Create
 
-Enum.names(self, readOnly=false)
-- Enum.ids(self, readOnly=false)
-- Enum.count(self)
-- Enum.getName(self, id)
+## Enum.names(self, readOnly=false)
+
+Returns a list of names.
+
+Input:
+
+- `readOnly`: If true, returns the internal list of names. Modifying this list results in undefined behavior. By default, it is false, and a copy of the list is returned. This copy is safe for editing. This variable should only be set to true to save on performance by avoiding an explicit copy, but then care must be taken NOT to modify this list.
+
+```miniscript
+import "bclib"
+
+trafficEnum = bclib.Enum.Create("GREEN YELLOW RED")
+
+print trafficEnum.names
+```
+
+Example output:
+
+```
+["GREEN", "YELLOW", "RED"]
+```
+
+## Enum.ids(self, readOnly=false)
+
+Returns a list of the numerical ids that represent the underlying enum values.
+
+Input:
+
+- `readOnly`: If true, returns the internal list of ids. Modifying this list results in undefined behavior. By default, it is false, and a copy of the list is returned. This copy is safe for editing. This variable should only be set to true to safe on performance by avoiding an explicit copy, but then care must be taken NOT to modify this list.
+
+```miniscript
+import "bclib"
+
+trafficEnum = bclib.Enum.Create("GREEN YELLOW RED")
+
+print trafficEnum.ids
+```
+
+Example output:
+
+```
+[0, 1, 2]
+```
+
+## Enum.count(self)
+
+Returns the number of names associated with this Enum. This is also the number of ids associated with this Enum.
+
+## Enum.getName(self, id)
+
+Returns the name corresponding to this Enum's id.
+
+```miniscript
+import "bclib"
+
+trafficEnum = bclib.Enum.Create("GREEN YELLOW RED")
+
+print trafficEnum.getName(trafficEnum.GREEN)
+```
+
+Example output:
+
+```
+GREEN
+```
+
+This is useful if you wish to log a recorded Enum value by name instead of by id.

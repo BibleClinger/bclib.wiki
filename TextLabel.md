@@ -23,7 +23,7 @@ This function actually can be thought of as having two overloaded forms. In the 
 - `column`: a number representing which column of the TextDisplay this label should be positioned
 - `row`: a number representing which row of the TextDisplay this label should be positioned
 
-If both `column` and `row` are NOT numbers, then the function attempts to read `column` as a map of parameters for advanced TextLabel creation. If `column` is NOT a map, then this fails, and `null` is returned.
+If either `column` and `row` are NOT numbers, then the function attempts to read `column` as a map of parameters for advanced TextLabel creation. If `column` is NOT a map, then this fails, and `null` is returned.
 
 The following map parameters are accepted:
 

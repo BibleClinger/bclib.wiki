@@ -4,7 +4,7 @@ Miscellaneous functions that don't quite have a home -- at least not yet.
 
 # API Summary
 
-- parseMapArgs(mapArgs, search, default=null, remove=false)
+- `parseMapArgs(mapArgs, search, default=null, remove=false)`
 
 # Detailed Documentation
 

@@ -8,12 +8,12 @@ In short, if you find yourself using a number variable to represent one state ou
 
 # API Summary
 
-- Enum.Create(names, numericals=null)
-- Enum.Make(names, numericals=null)
-- Enum.names(self, readOnly=false)
-- Enum.ids(self, readOnly=false)
-- Enum.count(self)
-- Enum.getName(self, id)
+- `Enum.Create(names, numericals=null)`
+- `Enum.Make(names, numericals=null)`
+- `Enum.names(self, readOnly=false)`
+- `Enum.ids(self, readOnly=false)`
+- `Enum.count(self)`
+- `Enum.getName(self, id)`
 
 # Detailed Documentation
 

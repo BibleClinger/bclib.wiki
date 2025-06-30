@@ -62,7 +62,7 @@ Prints `text` at the column and row of the label. If the length of `text` is les
 
 Input:
 
-- `text`: If null, then clears the label, including the prefix. If an empty string, then clears the label, excluding the prefix. If a non-empty string, then it prints `text` with the prefix, is specified.
+- `text`: If null, then clears the label, including the prefix. If an empty string, then clears the label, excluding the prefix. If a non-empty string, then it attempts to print `text`. Also, if `prefix` has been defined, then `prefix` is prepended to `text` before the print.
 
 Example code:
 

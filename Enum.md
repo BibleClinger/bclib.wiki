@@ -1,6 +1,7 @@
 # API
 
-- [Enum.Create(names, numericals=null)](Enum.Create(names,-numericals=null)
+- [Enum.Create(names, numericals=null)](#Enum.Create(names,-numericals=null)
+- [text](url)
 - Enum.Make(names, numericals=null)
 - Enum.names(self, readOnly=false)
 - Enum.ids(self, readOnly=false)

@@ -6,13 +6,13 @@ This class represents a text label that keeps track of what text was written and
 
 # API Summary
 
-- TextLabel.Create
-- TextLabel.Make
-- TextLabel.print
-- TextLabel.clear
-- TextLabel.setDisplay
-- TextLabel.setPrefix
-- TextLabel.move
+- `TextLabel.Create`
+- `TextLabel.Make`
+- `TextLabel.print`
+- `TextLabel.clear`
+- `TextLabel.setDisplay`
+- `TextLabel.setPrefix`
+- `TextLabel.move`
 
 # Detailed Documentation
 

@@ -28,6 +28,8 @@ trafficEnum = bclib.Enum.Create("GREEN YELLOW RED")
 
 `trafficEnum` is now a map with three string entries (ie. "GREEN", "YELLOW", and "RED") with each one corresponding to a unique numerical id.
 
+Note: The names and ids associated with an Enum type cannot be changed safely after type creation.
+
 ## Enum.Make(names, numericals=null)
 
 Alias for Enum.Create

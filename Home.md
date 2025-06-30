@@ -1,6 +1,6 @@
 Welcome to the bclib wiki!
 
 - bclib.ms
-- Enum
+- [Enum](Enum)
 - TextLabel
 - Functions

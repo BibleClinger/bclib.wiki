@@ -32,8 +32,8 @@ The following map parameters are accepted:
 - `row`: the row to write the label. Default: 0
 - `eraseChar`: if a character needs to be erased, this character will be used. If you supply a string, only the first character will be used. This is useful if you have a TextDisplay where a space is not the default background value, perhaps in some ASCII-style art games. This can also be useful for debugging to make sure your labels are properly printing and erasing. Default: " " (ie. a space)
 - `terminatorChar`: the character to write at the end of each print operation. If you supply a string, only the first character is used. **This is experimental.** If you find a practical use case for this, please let me know. Default: "" (ie. an empty string)
-- `color`: The color to print the text. You can use standard Mini Micro color strings, including the color constants such as `color.blue`. Default: `null`. A null value means that no color changes are done by at the time of printing.
-- `bgcolor`: The color to print the background of the text. You can use standard Mini Micro color strings, including the color constants such as `color.blue`. Default: `null`. A null value means that no color changes are done by at the time of printing. *Note: Support for this is currently not working.*
+- `color`: The color to print the text. You can use standard Mini Micro color strings, including the color constants such as `color.blue`. Default: `null`. A null value means that the TextDisplay's `color` is used.
+- `bgcolor`: The color to print the background of the text. You can use standard Mini Micro color strings, including the color constants such as `color.blue`. Default: `null`. A null value means that the TextDisplay's `backColor` is used. *Note: Support for this is currently not working.*
 - `maxLen`: The maximum length to print to the label, at which point the rest of the string will be truncated. Default: -1. Anything less than 1 carries a semantic meaning of no limit. This does not take the `prefix` into account.
 - `prefix`: A string prefixed to the label. This is not guarded by the `maxLen` entry. Default: "" (ie. an empty string)
 

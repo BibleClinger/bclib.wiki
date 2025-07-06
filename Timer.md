@@ -1,0 +1,76 @@
+# Purpose
+
+For keeping track of time and executing code when a certain amount of time is up.
+
+# API Summary
+
+- Timer.Create(seconds, callback, start=false, loop=false, data=null)
+- Timer.start
+- Timer.pause
+- Timer.stop
+- Timer.reset
+- Timer.isActive
+- Timer.setData
+- Timer.getData
+- Timer.tick
+- Timer.update
+
+# Detailed Documentation
+
+## Timer.Create(seconds, callback, start=false, loop=false, data=null)
+
+This function creates a timer object. This object must be ticked by an external source. See Timer.Tick.
+
+Input:
+
+- `seconds`: The time in seconds before the timer should alert.
+- `callback`: The callback object or function for when the timer has alerted. If `callback` is a function, then it is called directly with the timer being passed as the argument. If `callback` is a map, then the function checks if it can safely invoke `callback.timedOut(self)` before doing so.
+- `start`: If true, marks the timer as immediately. Default: false.
+- `loop`: If true, will start the timer over after it alerts, and will alert again. Default: false
+- `data`: Arbitrary data that the timer should hold, perhaps for reference. Retrievable via `Timer.getData`.
+
+## Timer.start
+
+Marks the timer as active. Timer.tick will cause the timer object to count time. This must be called to start a timer, and it must be called to resume a timer after it has been paused.
+
+## Timer.pause
+
+Marks the timer as inactive. Timer.tick will have no effect.
+
+## Timer.stop(self, newTimer)
+
+The timer is made inactive, and its internal count reset. This is equivalent to calling `Timer.pause` and then `Timer.reset`.
+
+Input:
+- `newTimer`: The time in seconds before the timer should alert the next time.
+
+## Timer.reset
+
+Resets the internal count of the timer. This does not change whether the timer is active or not.
+
+## Timer.isActive
+
+Return: true, if the timer is still active; false if not.
+
+## Timer.setData
+
+Sets the arbitrary data stored in the Timer object.
+
+Input:
+- `data`: the arbitrary data that is stored in the Timer object
+
+## Timer.getData
+
+Retrieves the arbitrary data stored int the Timer object.
+
+## Timer.tick
+
+Ticks the timer along.
+
+Input:
+
+- `delta`: The amount of time that passed since the last tick.
+
+## Timer.update
+
+Alias for Timer.tick

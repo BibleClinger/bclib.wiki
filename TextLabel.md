@@ -10,6 +10,8 @@ This class represents a text label that keeps track of what text was written and
 - `TextLabel.Make`
 - `TextLabel.print`
 - `TextLabel.clear`
+- `TextLabel.setColor`
+- `TextLabel.setBackColor`
 - `TextLabel.setDisplay`
 - `TextLabel.setPrefix`
 - `TextLabel.move`
@@ -98,6 +100,20 @@ Input:
 - `display`: The TextDisplay to which to bind this TextLabel.
 
 Note: This forces a clear of the TextLabel.
+
+# TextLabel.setColor(self, newColor)
+
+This sets the color of the label.
+
+Input:
+`newColor`: A Mini Micro color string, such as "#FFFFFF" or `color.white`.
+
+# TextLabel.setBackColor(self, newBackColor)
+
+This sets the background color of the label.
+
+Input:
+`newColor`: A Mini Micro color string, such as "#FFFFFF" or `color.white`.
 
 # TextLabel.setPrefix(self, prefix)
 

@@ -24,7 +24,7 @@ This function creates a timer object. This object must be ticked by an external 
 Input:
 
 - `seconds`: The time in seconds before the timer should alert.
-- `callback`: The callback object or function for when the timer has alerted. If `callback` is a function, then it is called directly with the timer being passed as the argument. If `callback` is a map, then the function checks if it can safely invoke `callback.timedOut(self)` before doing so.
+- `callback`: The callback object or function for when the timer has alerted. If `callback` is a function, then it is called directly with the timer being passed as the argument. If `callback` is a map, then the function checks if it can safely invoke `callback.onTimeout(self)` before doing so.
 - `start`: If true, marks the timer as immediately. Default: false.
 - `loop`: If true, will start the timer over after it alerts, and will alert again. Default: false
 - `data`: Arbitrary data that the timer should hold, perhaps for reference. Retrievable via `Timer.getData`.

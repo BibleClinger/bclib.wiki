@@ -24,7 +24,7 @@ end function
 
 engine = bclib.Engine.Create()
 timer = bclib.Timer.Create(timeToWait, @onTimeout, true, false, engine)
-engine.add(timer)
+engine.add timer
 
 print "We wait " + timeToWait + " seconds..."
 engine.run

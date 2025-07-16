@@ -6,6 +6,6 @@ bclib is a collection of MiniScript libraries written for Mini Micro by BibleCli
 - [Enum](Enum)
 - [TextLabel](TextLabel)
 - [Timer](Timer)
-- Engine
+- [Engine](Engine)
 - Machine
 - Audio

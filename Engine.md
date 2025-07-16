@@ -9,7 +9,7 @@ The classic example would be the game loop. A game might require audio, keyboard
 
 These functions are all optional.
 
-This can also be used to provide automated ticking without needing to set up your own loop:
+This can also be used to provide automated ticking without needing to set up your own loop. If you use Timer, for example, it will need to be ticked by some external source. Engine can fulfill this.
 
 ```julia
 import "bclib"

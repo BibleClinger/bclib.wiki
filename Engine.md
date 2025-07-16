@@ -22,7 +22,7 @@ onTimeout = function(timer)
     engine.quit
 end function
 
-engine = bclib.Engine.Create()
+engine = bclib.Engine.Create
 timer = bclib.Timer.Create(timeToWait, @onTimeout, true, false, engine)
 engine.add timer
 

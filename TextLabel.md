@@ -16,7 +16,17 @@ This class represents a text label that keeps track of what text was written and
 - `TextLabel.setPrefix`
 - `TextLabel.move`
 
-# Detailed Documentation
+# Property Documentation
+
+## `TextLabel.eJustificationType`
+
+- `TextLabel.eJustificationType.LEFT` is the default and aligns left, so `row` and `column` represent the first character printed. `prefix` is printed on the left. This is the default option.
+- `TextLabel.eJustificationType.RIGHT` is the default and aligns right, so `row` and `column` represent the last character printed. `prefix` is printed on the right.
+- `TextLabel.eJustificationType.CENTER` attempts to center the text around `row` and `column`. `prefix` is printed on the left.
+- `TextLabel.eJustificationType.PREFIXCENTER` is the same as `TextLabel.eJustificationType.CENTER`, but provided for convenience.
+- `TextLabel.eJustificationType.CENTERPREFIX` is similar to `TextLabel.eJustificationType.CENTER`, but `prefix` is printed on the right.
+
+# Function Documentation
 
 ## TextLabel.Create(column, row=null)
 
@@ -39,11 +49,6 @@ The following map parameters are accepted:
 - `maxLen`: The maximum length to print to the label, at which point the rest of the string will be truncated. Default: -1. Anything less than 1 carries a semantic meaning of no limit. This does not take the `prefix` into account.
 - `prefix`: A string prefixed to the label. This is not guarded by the `maxLen` entry. Default: "" (ie. an empty string)
 - `justification`: A `TextLabel.eJustificationType` value. This determines how text should be aligned based on the given row and column.
-    - `TextLabel.eJustificationType.LEFT` is the default and aligns left, so `row` and `column` represent the first character printed. `prefix` is printed on the left. This is the default option.
-    - `TextLabel.eJustificationType.RIGHT` is the default and aligns right, so `row` and `column` represent the last character printed. `prefix` is printed on the right.
-    - `TextLabel.eJustificationType.CENTER` attempts to center the text around `row` and `column`. `prefix` is printed on the left.
-    - `TextLabel.eJustificationType.PREFIXCENTER` is the same as `TextLabel.eJustificationType.CENTER`, but provided for convenience.
-    - `TextLabel.eJustificationType.CENTERPREFIX` is similar to `TextLabel.eJustificationType.CENTER`, but `prefix` is printed on the right.
 
 Example 1:
 

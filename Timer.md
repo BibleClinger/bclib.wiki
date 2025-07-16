@@ -2,6 +2,28 @@
 
 For keeping track of time and executing code when a certain amount of time is up.
 
+Instances of Timer need to be ticked by an external source. One way to do this without rolling out the loop yourself is to use [Engine](Engine). This is an example:
+
+```julia
+import "bclib"
+
+timeToWait = 5
+
+onTimeout = function(timer)
+    print "It's been " + timeToWait + " seconds!"
+    engine = timer.getContext
+    engine.quit
+end function
+
+engine = bclib.Engine.Create
+timer = bclib.Timer.Create(timeToWait, @onTimeout, true, false, engine)
+engine.add timer
+
+print "We wait " + timeToWait + " seconds..."
+engine.run
+print "Program over!"
+```
+
 # API Summary
 
 - Timer.Create(seconds, callback, start=false, loop=false, data=null)

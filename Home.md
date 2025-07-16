@@ -7,4 +7,5 @@ Welcome to the bclib wiki!
 - [TextLabel](TextLabel)
 - [Timer](Timer)
 - Engine
+- Machine
 - Audio

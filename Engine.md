@@ -5,7 +5,7 @@ The classic example would be the game loop. A game might require audio, keyboard
 - `init`: Called immediately when added to the Engine
 - `tick`: Called each iteration of the loop
 - `update`: Called each iteration of the loop, if there is no `tick` function defined
-- deinit`: Called upon exiting of the loop
+- `deinit`: Called upon exiting of the loop
 
 These functions are all optional.
 

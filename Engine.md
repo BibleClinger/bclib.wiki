@@ -1,6 +1,6 @@
 This class is meant to provide a main program loop, such as a game loop, with the ability to have other code receive updates from it.
 
-The classic example would be the game loop. A game might require audio, keyboard and mouse input, graphics updates, and physics calculations. Each one of these features can be handled by an individual object. These objects can be passed to an instance of the Engine class. The term we are using for these objects will be "interfaces." This instance will attempt to call the follow functions on each interface, if they are defined:
+The classic example would be the game loop. A game might require audio, keyboard and mouse input, graphics updates, and physics calculations. Each one of these features can be handled by an individual object. These objects can be passed to an instance of the Engine class for regular updating. The term we are using for these objects will be "interfaces." This instance will attempt to call the following functions on each interface, if they are defined:
 
 - `init`: Called immediately when added to the Engine
 - `tick`: Called each iteration of the loop
@@ -9,7 +9,7 @@ The classic example would be the game loop. A game might require audio, keyboard
 
 These functions are all optional.
 
-This can also be used to provide automated ticking without needing to set up your own loop. If you use Timer, for example, it will need to be ticked by some external source. Engine can fulfill this.
+This can also be used to provide automated ticking without needing to set up your own loop. If you use Timer, for example, it will need to be ticked by some external source. Engine can fulfill this requirement.
 
 ```julia
 import "bclib"

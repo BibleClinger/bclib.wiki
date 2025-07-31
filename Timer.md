@@ -7,17 +7,15 @@ Instances of Timer need to be ticked by an external source. One way to do this w
 ```julia
 import "bclib"
 
-timeToWait = 5
+timeToWait = 5 // Time in seconds that we want the timer to run
 
 onTimeout = function(timer)
     print "It's been " + timeToWait + " seconds!"
-    engine = timer.getContext
     engine.quit
 end function
 
-engine = bclib.Engine.Create
-timer = bclib.Timer.Create(timeToWait, @onTimeout, true, false, engine)
-engine.add timer
+timer = bclib.Timer.Create(timeToWait, @onTimeout, true)
+engine = bclib.Engine.Create(timer)
 
 print "We wait " + timeToWait + " seconds..."
 engine.run
@@ -96,3 +94,13 @@ Input:
 ## Timer.update
 
 Alias for Timer.tick
+
+## Timer.timeLeft
+
+Amount of time left in seconds before the timer expires.
+
+Note: receiving a value from this function does not mean that the timer is active.
+
+## Timer.timeTotal
+
+Amount of time this timer was last set in seconds.

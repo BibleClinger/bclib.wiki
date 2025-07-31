@@ -97,10 +97,10 @@ Alias for Timer.tick
 
 ## Timer.timeLeft
 
-Amount of time left in seconds before the timer expires.
+Amount of time left in seconds before the timer should alert.
 
 Note: receiving a value from this function does not mean that the timer is active.
 
 ## Timer.timeTotal
 
-Amount of time this timer was last set in seconds.
+Amount of time in seconds that this timer was set to alert.

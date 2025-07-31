@@ -72,7 +72,7 @@ Resets the internal count of the timer. This does not change whether the timer i
 
 Return: true, if the timer is still active; false if not.
 
-## Timer.setContext
+## Timer.setContext(self, context)
 
 Sets the arbitrary context stored in the Timer object.
 
@@ -83,7 +83,7 @@ Input:
 
 Retrieves the arbitrary context stored in the Timer object.
 
-## Timer.tick
+## Timer.tick(self, delta)
 
 Ticks the timer along if and only if the timer is active. See Timer.Create, Timer.start and Timer.isActive.
 

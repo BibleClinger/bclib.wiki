@@ -85,7 +85,7 @@ Retrieves the arbitrary context stored in the Timer object.
 
 ## Timer.tick
 
-Ticks the timer along.
+Ticks the timer along if and only if the timer is active. See Timer.Create, Timer.start and Timer.isActive.
 
 Input:
 

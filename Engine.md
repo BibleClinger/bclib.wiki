@@ -35,14 +35,15 @@ Engine provides the ticking mechanism for the timer. Alternatively, you would ne
 
 # API Summary
 
-- Engine.Create
-- Engine.Make
-- Engine.add
-- Engine.remove
-- Engine.setContext
-- Engine.getContext
-- Engine.quit
-- Engine.run
+- Engine
+    - Engine.Create
+    - Engine.Make
+    - Engine.add
+    - Engine.remove
+    - Engine.setContext
+    - Engine.getContext
+    - Engine.quit
+    - Engine.run
 - Interface
     - Interface: init
     - Interface: tick

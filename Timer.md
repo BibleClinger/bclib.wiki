@@ -74,16 +74,16 @@ Resets the internal count of the timer. This does not change whether the timer i
 
 Return: true, if the timer is still active; false if not.
 
-## Timer.setData
+## Timer.setContext
 
-Sets the arbitrary data stored in the Timer object.
+Sets the arbitrary context stored in the Timer object.
 
 Input:
-- `data`: the arbitrary data that is stored in the Timer object
+- `context`: the arbitrary context that is stored in the Timer object
 
-## Timer.getData
+## Timer.getContext
 
-Retrieves the arbitrary data stored int the Timer object.
+Retrieves the arbitrary context stored in the Timer object.
 
 ## Timer.tick
 

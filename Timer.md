@@ -24,16 +24,21 @@ print "Program over!"
 
 # API Summary
 
-- Timer.Create(seconds, callback, start=false, loop=false, data=null)
-- Timer.start
-- Timer.pause
-- Timer.stop
-- Timer.reset
-- Timer.isActive
-- Timer.setData
-- Timer.getData
-- Timer.tick
-- Timer.update
+- Timer:
+    - Timer.Create(seconds, callback, start=false, loop=false, data=null)
+    - Timer.start
+    - Timer.pause
+    - Timer.stop
+    - Timer.reset
+    - Timer.isActive
+    - Timer.setData
+    - Timer.getData
+    - Timer.tick
+    - Timer.update
+- Callback:
+    - Callback.onTimer(self, timer) or Callback(timer)
+
+Note: Callback is not a class but an implementation for user objects to correspond to.
 
 # Detailed Documentation
 
@@ -104,3 +109,12 @@ Note: receiving a value from this function does not mean that the timer is activ
 ## Timer.timeTotal
 
 Amount of time in seconds that this timer was set to alert.
+
+## Callback.onTimer(self, timer) or Callback(timer)
+
+The timer calls a callback when the timer has expired. The callback can be either a map with an `onTimer` function, or else it can be a direct funcRef. In either case, the timer itself is passed as an argument.
+
+Input:
+`timer`: The timer that alerted and is calling this callback.
+
+Note: See `Timer.getContext` and `Timer.setContext` for ways of sharing data between the callback and other parts of code.

@@ -8,4 +8,5 @@ bclib is a collection of MiniScript libraries written for Mini Micro by BibleCli
 - [Timer](Timer)
 - [Engine](Engine)
 - [Machine](Machine)
+- [Logger][Logger]
 - Audio

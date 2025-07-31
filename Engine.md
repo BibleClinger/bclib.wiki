@@ -14,17 +14,15 @@ This can also be used to provide automated ticking without needing to set up you
 ```julia
 import "bclib"
 
-timeToWait = 5
+timeToWait = 5 // Time in seconds that we want the timer to run
 
 onTimeout = function(timer)
     print "It's been " + timeToWait + " seconds!"
-    engine = timer.getContext
     engine.quit
 end function
 
-engine = bclib.Engine.Create
-timer = bclib.Timer.Create(timeToWait, @onTimeout, true, false, engine)
-engine.add timer
+timer = bclib.Timer.Create(timeToWait, @onTimeout, true)
+engine = bclib.Engine.Create(timer)
 
 print "We wait " + timeToWait + " seconds..."
 engine.run

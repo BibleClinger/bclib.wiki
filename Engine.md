@@ -53,9 +53,7 @@ Note: Interface is not a class, but an implementation for user objects to corres
 
 # Function Documentation
 
-## Engine.Create
-
-Engine.Create = function(interfaces = null, context = null)
+## Engine.Create(interfaces = null, context = null)
 
 Input:
 - `interfaces`: This can be a list or a single instance, but each interface is expected to be either a funcRef or an object with a `tick` or `update` function. If it is neither, then it will simply waste CPU cycles being there.

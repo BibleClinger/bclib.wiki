@@ -2,20 +2,21 @@ This class is to be used for logging, such as logging errors, information, or de
 
 # API Documentation
 
-Logger.Create
-Logger.Make
-Logger.filter
-Logger.filterIn
-Logger.filterOut
-Logger.log
-Logger.trace
-Logger.debug
-Logger.info
-Logger.warn
-Logger.error
-Logger.fatal
-Logger.format
-Logger.deinit
+- Logger.Create
+- Logger.Make
+- Logger.filter
+- Logger.filterIn
+- Logger.filterOut
+- Logger.log
+- Logger.trace
+- Logger.debug
+- Logger.info
+- Logger.warn
+- Logger.error
+- Logger.fatal
+- Logger.format
+- Logger.flush
+- Logger.deinit
 
 # Detailed Documentation
 

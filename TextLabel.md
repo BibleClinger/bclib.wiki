@@ -6,6 +6,10 @@ This class represents a text label that keeps track of what text was written and
 
 # API Summary
 
+Fields:
+- `TextLabel.eJustificationType`
+
+Functions:
 - `TextLabel.Create`
 - `TextLabel.Make`
 - `TextLabel.print`

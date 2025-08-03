@@ -26,7 +26,7 @@ Functions:
 
 # Property Documentation
 
-## Logger.eLevels
+## Logger.eLevels: Enum
 - TRACE
 - DEBUG
 - INFO

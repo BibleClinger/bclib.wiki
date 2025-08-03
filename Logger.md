@@ -2,7 +2,7 @@ This class is to be used for logging, such as logging errors, information, or de
 
 # API Documentation
 
-Fields:
+Properties:
 
 - Logger.eLevels: Enum
 
@@ -24,7 +24,19 @@ Functions:
 - Logger.flush
 - Logger.deinit
 
-# Detailed Documentation
+# Property Documentation
+
+## Logger.eLevels
+- TRACE
+- DEBUG
+- INFO
+- WARNING
+- ERROR
+- FATAL
+
+These represent the different levels of severity of significance of the log.
+
+# Function Documentation
 
 ## Logger.Create(destination)
 

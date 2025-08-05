@@ -130,7 +130,7 @@ Input:
 
 Map interfaces may implement a `tick` function with the function signature above. Although it is optional, there is usually no point in not implementing it.
 
-funcRefs will be called with a single argument `delta`, and will not have access to the Engine instance unless provided via `globals` or `outers`.
+funcRefs will be called with a single argument `delta`, and will not have access to the Engine instance unless provided via `globals` or `outer`.
 
 Input:
 - `delta`: The amount of time in seconds that has passed since the last frame.

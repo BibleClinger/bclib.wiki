@@ -28,15 +28,15 @@ print "Program over!"
     - Timer.Create(seconds, callback, start=false, loop=false, context=null)
     - Timer.start
     - Timer.pause
-    - Timer.stop
-    - Timer.setLoop
+    - Timer.stop(self, newTime)
+    - Timer.setLoop(self, loop)
     - Timer.getLoop
-    - Timer.reset
+    - Timer.reset(self, newTime)
     - Timer.isActive
-    - Timer.setData
+    - Timer.setData(self, data)
     - Timer.getData
-    - Timer.tick
-    - Timer.update
+    - Timer.tick(self, delta)
+    - Timer.update(self, delta)
 - Callback:
     - Callback.onTimer(self, timer) or Callback(timer)
 

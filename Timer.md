@@ -25,7 +25,7 @@ print "Program over!"
 # API Summary
 
 - Timer:
-    - Timer.Create(seconds, callback, start=false, loop=false, data=null)
+    - Timer.Create(seconds, callback, start=false, loop=false, context=null)
     - Timer.start
     - Timer.pause
     - Timer.stop
@@ -52,7 +52,7 @@ Input:
 - `callback`: The callback object or function for when the timer has alerted. If `callback` is a function, then it is called directly with the timer being passed as the argument. If `callback` is a map, then the function checks if it can safely invoke `callback.onTimeout(self)` before doing so.
 - `start`: If true, marks the timer as immediately. Default: false.
 - `loop`: If true, will start the timer over after it alerts, and will alert again. Default: false
-- `data`: Arbitrary data that the timer should hold, perhaps for reference. Retrievable via `Timer.getData`.
+- `context`: Arbitrary data that the timer should hold, perhaps for reference. Retrievable via `Timer.getContext`.
 
 ## Timer.start
 
@@ -62,16 +62,19 @@ Marks the timer as active. Timer.tick will cause the timer object to count time.
 
 Marks the timer as inactive. Timer.tick will have no effect.
 
-## Timer.stop(self, newTimer)
+## Timer.stop(self, newTime)
 
 The timer is made inactive, and its internal count reset. This is equivalent to calling `Timer.pause` and then `Timer.reset`.
 
 Input:
-- `newTimer`: The time in seconds before the timer should alert the next time.
+- `newTime`: The time in seconds before the timer should alert the next time. Default: null
 
-## Timer.reset
+## Timer.reset(self, newTime)
 
 Resets the internal count of the timer. This does not change whether the timer is active or not.
+
+Input:
+- `newTime`: The time in seconds before the timer should alert the next time. Default: null
 
 ## Timer.isActive
 

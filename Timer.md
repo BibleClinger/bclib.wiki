@@ -29,6 +29,8 @@ print "Program over!"
     - Timer.start
     - Timer.pause
     - Timer.stop
+    - Timer.setLoop
+    - Timer.getLoop
     - Timer.reset
     - Timer.isActive
     - Timer.setData
@@ -69,12 +71,27 @@ The timer is made inactive, and its internal count reset. This is equivalent to 
 Input:
 - `newTime`: The time in seconds before the timer should alert the next time. Default: null
 
+Returns true if `newTime` was accepted, and false if it was not.
+
+## Timer.setLoop(self, loop=true)
+
+Sets whether the timer should loop or not.
+
+Input:
+`loop`: true or false. This can be a "truthy" value, since it is tested against `true`.
+
+## Timer.getLoop
+
+Returns true if the timer is set to loop, and false otherwise.
+
 ## Timer.reset(self, newTime)
 
 Resets the internal count of the timer. This does not change whether the timer is active or not.
 
 Input:
 - `newTime`: The time in seconds before the timer should alert the next time. Default: null
+
+Returns true if `newTime` was accepted, and false if it was not.
 
 ## Timer.isActive
 

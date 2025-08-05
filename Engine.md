@@ -56,7 +56,7 @@ Note: Interface is not a class, but an implementation for user objects to corres
 ## Engine.Create(interfaces = null, context = null)
 
 Input:
-- `interfaces`: This can be a list or a single instance, but each interface is expected to be either a funcRef or an object with a `tick` or `update` function. If it is neither, then it will simply waste CPU cycles being there.
+- `interfaces`: This can be a list or a single instance, but each interface is usually expected to be either a funcRef or else an object with a `tick` or `update` function. See the Interface API.
 - `context`: Any optional and arbitrary item that you want the Engine to have. This can be used to share game state data between interfaces, for example.
 
 All map interfaces are examined for an `init` function. If it exists, it is called.

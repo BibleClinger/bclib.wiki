@@ -45,9 +45,9 @@ Engine provides the ticking mechanism for the timer. Alternatively, you would ne
     - Engine.quit
     - Engine.run
 - Interface
-    - Interface: init
-    - Interface: tick
-    - Interface: deinit
+    - Interface.init
+    - Interface.tick
+    - Interface.deinit
 
 Note: Interface is not a class, but an implementation for user objects to correspond to.
 
